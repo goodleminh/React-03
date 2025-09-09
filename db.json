@@ -1,0 +1,86 @@
+{
+    "brands": [
+        {
+            "id": 1,
+            "brandName": "Apple"
+        },
+        {
+            "id": 2,
+            "brandName": "Samsung"
+        },
+        {
+            "id": 3,
+            "brandName": "Xiaomi"
+        },
+        {
+            "id": 4,
+            "brandName": "HONOR"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "productName": "Iphone 16 Pro Max",
+            "brandId": 1,
+            "productPrice": 1399.0,
+            "productThumbnail": "https://product.hstatic.net/200000845283/product/iphone_16_pro_max_white_-_1_copy_86069ec3730c48ada724ea3f276469cb.jpg",
+            "productDescription": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+        },
+        {
+            "id": 2,
+            "productName": "Iphone 16 Pro",
+            "brandId": 1,
+            "productPrice": 1099.0,
+            "productThumbnail": "https://www.huyhoangmobile.vn/upload/images_product/sub_images/2_20240913015800.jpg",
+            "productDescription": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+        },
+        {
+            "id": 5,
+            "productName": "Samsung Galaxy A36",
+            "brandId": 2,
+            "productPrice": 199.0,
+            "productThumbnail": "https://happyphone.vn/wp-content/uploads/2024/05/Samsung-Galaxy-A36-Tim.jpg",
+            "productDescription": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+        },
+        {
+            "id": 6,
+            "productName": "Samsung Galaxy S22 Ultra",
+            "brandId": 2,
+            "productPrice": 699.0,
+            "productThumbnail": "https://product.hstatic.net/1000370129/product/b744c498ef17ecce838339c_master_a2ae9ea25df24245b7032008af1e80ca_master_a16092611e72486a9915e3a2400dfd81_grande.png",
+            "productDescription": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+        },
+        {
+            "id": 9,
+            "productName": "Xiaomi Redmi note 14 pro",
+            "brandId": 3,
+            "productPrice": 599.0,
+            "productThumbnail": "https://product.hstatic.net/200000547251/product/14pro-tim_0da60d101d704975bb63b16b8dc79880_master.jpg",
+            "productDescription": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+        },
+        {
+            "id": 10,
+            "productName": "Xiaomi 14T pro",
+            "brandId": 3,
+            "productPrice": 799.0,
+            "productThumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzYdfHoC9_EFK1e_Kv-WKSAoPnbETrVgkJSQ&s",
+            "productDescription": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+        },
+        {
+            "id": 15,
+            "productName": "Honor X7b 8GB 256GB",
+            "brandId": 4,
+            "productPrice": 199.0,
+            "productThumbnail": "https://cdn2.cellphones.com.vn/x/media/catalog/product/m/a/may-tinh-all-in-one-asus-a3402wbak-wpc049w_37__1.png",
+            "productDescription": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+        },
+        {
+            "id": 16,
+            "productName": "Honor Magic V3 5G 12GB 512GB",
+            "brandId": 4,
+            "productPrice": 1399.8,
+            "productThumbnail": "https://cdn.tgdd.vn/Products/Images/42/332255/honor-magic-v3-green-thumb-600x600.jpg",
+            "productDescription": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+        }
+    ]
+}
